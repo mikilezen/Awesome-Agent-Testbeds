@@ -42,4 +42,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria and the entry form
 
 ## License
 
-The catalog text is dedicated to the public domain under [CC0 1.0](LICENSE). Listed projects keep their own licenses.
+The catalog is licensed under the [MIT License](LICENSE). Listed projects keep their own licenses.
